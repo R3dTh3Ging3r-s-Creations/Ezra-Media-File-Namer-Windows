@@ -1,0 +1,31 @@
+**/bin/
+**/obj/
+portable/
+reports/
+*.user
+
+# Local settings, credentials and generated data
+**/data/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.jsonl
+*.zip
+*.7z
+*.rar
+*.bak
+.vs/
+# Media inputs never belong in source control
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.m4v
